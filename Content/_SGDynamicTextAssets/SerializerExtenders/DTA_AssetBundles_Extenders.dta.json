@@ -16,12 +16,12 @@
 		{
 			"extenderId": "76C725B1-468E-52FE-EEFD-C1AC1F123392",
 			"className": "SGDTATestAssetBundleExtenderA",
-			"classPath": "/Script/SGDynamicTextAssetsEditor.SGDTATestAssetBundleExtenderA"
+			"classPath": "/Script/SGDynamicTextAssetsTests.SGDTATestAssetBundleExtenderA"
 		},
 		{
 			"extenderId": "9E5F1F9E-454B-DB40-314C-099B09998AB2",
 			"className": "SGDTATestAssetBundleExtenderB",
-			"classPath": "/Script/SGDynamicTextAssetsEditor.SGDTATestAssetBundleExtenderB"
+			"classPath": "/Script/SGDynamicTextAssetsTests.SGDTATestAssetBundleExtenderB"
 		}
 	]
 }
